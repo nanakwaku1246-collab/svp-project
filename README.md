@@ -20,7 +20,6 @@ either implementation can be read by the other.
 | `main.c` | C compressor; reads `input.txt` and writes `output.huf` |
 | `decompress.c` | C decompressor; reads `output.huf` and writes `restored.txt` |
 | `huffman.cpp` | C++ command-line compressor/decompressor |
-| `Untitled-1.cpp` | Duplicate C++ implementation of `huffman.cpp` |
 | `practice.c` | Small standalone CRC-32 example |
 | `input.txt` | Default C-version input file |
 | `output.huf` | Compressed C-version output |
